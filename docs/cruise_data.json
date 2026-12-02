@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T08:23:53.317250+00:00",
-  "updated_fmt": "02/12/2026 05:22",
+  "updated_at": "2026-12-02T17:25:29.917423+00:00",
+  "updated_fmt": "02/12/2026 14:24",
   "cruises": [
     {
       "id": "musica",
@@ -9,10 +9,10 @@
       "date_fmt": "01 Abr 2027",
       "nights": 14,
       "cabin": "Cabine Externa",
-      "price": 7445,
+      "price": 7263,
       "min_ever": 7335,
-      "pct_vs_min": 1.5,
-      "is_new_min": false,
+      "pct_vs_min": -1.0,
+      "is_new_min": true,
       "n_points": 86,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
     },
@@ -23,9 +23,9 @@
       "date_fmt": "14 Mar 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 8373,
+      "price": 8165,
       "min_ever": 7233,
-      "pct_vs_min": 15.8,
+      "pct_vs_min": 12.9,
       "is_new_min": false,
       "n_points": 76,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
@@ -37,10 +37,10 @@
       "date_fmt": "04 Abr 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 8402,
+      "price": 8181,
       "min_ever": 8402,
-      "pct_vs_min": 0.0,
-      "is_new_min": false,
+      "pct_vs_min": -2.6,
+      "is_new_min": true,
       "n_points": 86,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     }
