@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T06:42:29.739084+00:00",
-  "updated_fmt": "09/12/2026 03:41",
+  "updated_at": "2026-12-10T01:19:34.508358+00:00",
+  "updated_fmt": "09/12/2026 22:18",
   "cruises": [
     {
       "id": "divina",
@@ -9,9 +9,9 @@
       "date_fmt": "14 Mar 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 8525,
+      "price": 8733,
       "min_ever": 7233,
-      "pct_vs_min": 17.9,
+      "pct_vs_min": 20.7,
       "is_new_min": false,
       "n_points": 83,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
@@ -23,9 +23,9 @@
       "date_fmt": "04 Abr 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 8691,
+      "price": 8912,
       "min_ever": 8181,
-      "pct_vs_min": 6.2,
+      "pct_vs_min": 8.9,
       "is_new_min": false,
       "n_points": 93,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
