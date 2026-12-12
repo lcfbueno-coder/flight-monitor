@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-11T11:37:09.750041+00:00",
-  "updated_fmt": "11/12/2026 08:36",
+  "updated_at": "2026-12-12T03:25:49.177089+00:00",
+  "updated_fmt": "12/12/2026 00:24",
   "cruises": [
-    {
-      "id": "musica",
-      "name": "MSC Musica",
-      "route": "Santos → Tarragona",
-      "date_fmt": "01 Abr 2027",
-      "nights": 14,
-      "cabin": "Cabine Externa",
-      "price": 7925,
-      "min_ever": 7263,
-      "pct_vs_min": 9.1,
-      "is_new_min": false,
-      "n_points": 94,
-      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
-    },
     {
       "id": "divina",
       "name": "MSC Divina",
@@ -27,7 +13,7 @@
       "min_ever": 7233,
       "pct_vs_min": 20.7,
       "is_new_min": false,
-      "n_points": 85,
+      "n_points": 86,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     },
     {
@@ -37,12 +23,26 @@
       "date_fmt": "04 Abr 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 8912,
+      "price": 9362,
       "min_ever": 8181,
-      "pct_vs_min": 8.9,
+      "pct_vs_min": 14.4,
+      "is_new_min": false,
+      "n_points": 96,
+      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
+    },
+    {
+      "id": "musica",
+      "name": "MSC Musica",
+      "route": "Santos → Tarragona",
+      "date_fmt": "01 Abr 2027",
+      "nights": 14,
+      "cabin": "Cabine Externa",
+      "price": 9765,
+      "min_ever": 7263,
+      "pct_vs_min": 34.4,
       "is_new_min": false,
       "n_points": 95,
-      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
+      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
     }
   ]
 }
