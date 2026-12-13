@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T02:22:38.203081+00:00",
-  "updated_fmt": "12/12/2026 23:21",
+  "updated_at": "2026-12-13T09:42:19.145736+00:00",
+  "updated_fmt": "13/12/2026 06:41",
   "cruises": [
     {
       "id": "divina",
@@ -13,7 +13,7 @@
       "min_ever": 7233,
       "pct_vs_min": 20.7,
       "is_new_min": false,
-      "n_points": 86,
+      "n_points": 87,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     },
     {
@@ -27,7 +27,7 @@
       "min_ever": 8181,
       "pct_vs_min": 14.4,
       "is_new_min": false,
-      "n_points": 96,
+      "n_points": 97,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     },
     {
@@ -41,7 +41,7 @@
       "min_ever": 7263,
       "pct_vs_min": 34.4,
       "is_new_min": false,
-      "n_points": 95,
+      "n_points": 96,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
     }
   ]
