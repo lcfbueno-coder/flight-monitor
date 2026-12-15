@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T07:58:46.648073+00:00",
-  "updated_fmt": "15/12/2026 04:57",
+  "updated_at": "2026-12-15T16:22:51.362094+00:00",
+  "updated_fmt": "15/12/2026 13:21",
   "cruises": [
     {
       "id": "musica",
@@ -37,9 +37,9 @@
       "date_fmt": "04 Abr 2027",
       "nights": 16,
       "cabin": "Cabine Interna",
-      "price": 9362,
+      "price": 8912,
       "min_ever": 8181,
-      "pct_vs_min": 14.4,
+      "pct_vs_min": 8.9,
       "is_new_min": false,
       "n_points": 99,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
