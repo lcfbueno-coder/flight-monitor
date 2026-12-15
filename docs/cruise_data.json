@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T10:06:32.464814+00:00",
-  "updated_fmt": "14/12/2026 07:05",
+  "updated_at": "2026-12-15T07:58:46.648073+00:00",
+  "updated_fmt": "15/12/2026 04:57",
   "cruises": [
     {
       "id": "musica",
@@ -13,7 +13,7 @@
       "min_ever": 7263,
       "pct_vs_min": 9.1,
       "is_new_min": false,
-      "n_points": 97,
+      "n_points": 98,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
     },
     {
@@ -27,7 +27,7 @@
       "min_ever": 7233,
       "pct_vs_min": 20.7,
       "is_new_min": false,
-      "n_points": 88,
+      "n_points": 89,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     },
     {
@@ -41,7 +41,7 @@
       "min_ever": 8181,
       "pct_vs_min": 14.4,
       "is_new_min": false,
-      "n_points": 98,
+      "n_points": 99,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     }
   ]
