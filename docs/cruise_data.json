@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-16T10:13:06.920397+00:00",
-  "updated_fmt": "16/12/2026 07:12",
+  "updated_at": "2026-12-18T16:48:11.603149+00:00",
+  "updated_fmt": "18/12/2026 13:47",
   "cruises": [
-    {
-      "id": "musica",
-      "name": "MSC Musica",
-      "route": "Santos → Tarragona",
-      "date_fmt": "01 Abr 2027",
-      "nights": 14,
-      "cabin": "Cabine Externa",
-      "price": 7925,
-      "min_ever": 7263,
-      "pct_vs_min": 9.1,
-      "is_new_min": false,
-      "n_points": 99,
-      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
-    },
     {
       "id": "divina",
       "name": "MSC Divina",
@@ -27,7 +13,7 @@
       "min_ever": 7233,
       "pct_vs_min": 20.7,
       "is_new_min": false,
-      "n_points": 90,
+      "n_points": 91,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=DI20270314SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
     },
     {
@@ -41,8 +27,22 @@
       "min_ever": 8181,
       "pct_vs_min": 8.9,
       "is_new_min": false,
-      "n_points": 100,
+      "n_points": 101,
       "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=VI20270403SSZBCN&Type=CROL&MacroCategory=INS&Category=IB&NewCruise=true#/pricing"
+    },
+    {
+      "id": "musica",
+      "name": "MSC Musica",
+      "route": "Santos → Tarragona",
+      "date_fmt": "01 Abr 2027",
+      "nights": 14,
+      "cabin": "Cabine Externa",
+      "price": 9765,
+      "min_ever": 7263,
+      "pct_vs_min": 34.4,
+      "is_new_min": false,
+      "n_points": 100,
+      "url": "https://www.msccruzeiros.com.br/Booking?CruiseID=MU20270401SSZTAR&Type=CROL&MacroCategory=OUT&Category=OB&NewCruise=true#/pricing"
     }
   ]
 }
